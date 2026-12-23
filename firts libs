@@ -1,0 +1,9 @@
+import math
+import numpy
+import matplotlib.pyplot as plt
+from matplotlib.animation import FuncAnimation
+from matplotlib.widgets import Slider
+import subprocess, sys
+subprocess.run([sys.executable, "-m", "pip", "install", "seaborn"])
+import seaborn #pip install seaborn
+print('123')
